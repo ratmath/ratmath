@@ -73,3 +73,6 @@
 [submodule "shelf/ratmath"]
 	path = shelf/ratmath
 	url = git@github.com:ratmath/shelf.git
+[submodule "rix-bridge"]
+	path = rix-bridge
+	url = git@github.com:ratmath/rix-bridge.git

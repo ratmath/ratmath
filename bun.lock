@@ -58,7 +58,7 @@
     },
     "rix": {
       "name": "@ratmath/rix",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "bin": {
         "rix": "./bin/rix.js",
         "rix-to-ir": "./bin/rix-to-ir.js",
@@ -71,11 +71,30 @@
         "@lezer/highlight": "^1.2.3",
         "@lezer/lr": "^1.4.10",
         "@ratmath/core": "^0.12.0",
+        "@ratmath/rix-bridge": "^0.2.0",
       },
       "devDependencies": {
         "@lezer/generator": "^1.8.0",
         "marked": "^15.0.12",
       },
+    },
+    "rix-bridge": {
+      "name": "@ratmath/rix-bridge",
+      "version": "0.2.0",
+      "dependencies": {
+        "@ratmath/core": "^0.12.0",
+        "ratmath": "^0.12.0",
+      },
+      "devDependencies": {
+        "@ratmath/rix": "github:ratmath/rix#d630803844",
+        "typescript": "5.9",
+      },
+      "peerDependencies": {
+        "@ratmath/rix": ">=0.2.0",
+      },
+      "optionalPeers": [
+        "@ratmath/rix",
+      ],
     },
     "shelf/algebraic": {
       "name": "@ratmath/algebraic",
@@ -362,6 +381,8 @@
 
     "@ratmath/rix": ["@ratmath/rix@workspace:rix"],
 
+    "@ratmath/rix-bridge": ["@ratmath/rix-bridge@workspace:rix-bridge"],
+
     "@ratmath/stats": ["@ratmath/stats@workspace:shelf/stats"],
 
     "@ratmath/structures": ["@ratmath/structures@workspace:shelf/structures"],
@@ -631,6 +652,8 @@
     "@fast-csv/parse/@types/node": ["@types/node@14.18.63", "", {}, "sha512-fAtCfv4jJg+ExtXhvCkCqUKZ+4ok/JQk01qDKhL5BDDoS3AxKXhV5/MAVUZyQnSEd2GT92fkgZl0pz0Q0AzcIQ=="],
 
     "@protobi/exceljs/saxes": ["saxes@5.0.1", "", { "dependencies": { "xmlchars": "^2.2.0" } }, "sha512-5LBh1Tls8c9xgGjw3QrMwETmTMVk0oFgvrFSvWx62llR2hcEInrKNZ2GZCCuuy2lvWrdl5jhbpeqc5hRYKFOcw=="],
+
+    "@ratmath/rix-bridge/@ratmath/rix": ["@ratmath/rix@github:ratmath/rix#d630803", { "dependencies": { "@codemirror/language": "^6.12.4", "@lezer/common": "^1.5.2", "@lezer/highlight": "^1.2.3", "@lezer/lr": "^1.4.10", "@ratmath/core": "^0.12.0" }, "bin": { "rix": "./bin/rix.js", "rix-to-ir": "./bin/rix-to-ir.js", "rix-language-server": "./bin/rix-language-server.js", "rix-worker": "./bin/rix-worker.js" } }, "ratmath-rix-d630803", "sha512-JAcqCl4mzi88ouKsiR7SaZYvr6OwrX/sCstxfla78lAC/KRj0/BTGpk91+23S2nxxFFfzwjNJRgRaakE63fAGw=="],
 
     "@types/bun/bun-types": ["bun-types@1.3.5", "", { "dependencies": { "@types/node": "*" } }, "sha512-inmAYe2PFLs0SUbFOWSVD24sg1jFlMPxOjOSSCYqUgn4Hsc3rDc7dFvfVYjFPNHtov6kgUeulV4SxbuIV/stPw=="],
 
